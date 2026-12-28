@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    {
+      "name": "env_name",
+      "note": "",
+      "type": "String",
+      "value": "dev"
+    },
+    {
+      "name": "landing_path",
+      "note": "",
+      "type": "String",
+      "value": "Files/landing"
+    },
+    {
+      "name": "quarantine_path",
+      "note": "",
+      "type": "String",
+      "value": "Files/quarantine"
+    },
+    {
+      "name": "bronze_lakehouse_id",
+      "note": "",
+      "type": "String",
+      "value": "9bf3b13f-535e-4ae6-ae53-e12583fe919f"
+    },
+    {
+      "name": "silver_lakehouse_id",
+      "note": "",
+      "type": "String",
+      "value": "c3edd3ab-217a-428a-9803-292e8d36da2c"
+    },
+    {
+      "name": "gold_lakehouse_id",
+      "note": "",
+      "type": "String",
+      "value": "35f034dd-776e-4fb6-ac89-ea8192b77892"
+    },
+    {
+      "name": "alert_email_to",
+      "note": "",
+      "type": "String",
+      "value": "rofidab@gmail.com"
+    }
+  ]
+}
